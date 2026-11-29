@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "youtube-music",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "YouTube Music",
   "summary": "Playback, likes, shuffle and your playlists in YouTube Music Desktop.",
   "description": "For the YouTube Music Desktop app: play, skip, like or dislike, shuffle and repeat, the player's own volume, and wheels for your playlists and the queue.",

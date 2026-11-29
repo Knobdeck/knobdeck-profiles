@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "vs-code",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "VS Code",
   "summary": "Command palette, panels, tasks and debugging for Visual Studio Code.",
   "description": "Drives VS Code through the KnobDeck companion extension (the plugin's setup installs it). Task and debug wheels list what your workspace defines.",

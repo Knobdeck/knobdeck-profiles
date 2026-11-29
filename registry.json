@@ -4,7 +4,7 @@
   "profiles": [
     {
       "id": "browser-tabs",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Browser Tabs",
       "summary": "Tabs, history and zoom for Chrome, Edge and Firefox.",
       "description": "Uses the KnobDeck browser companion extension: open, close and reopen tabs, move between them, go back and forward, zoom, and wheels for bookmarks and history.",
@@ -31,11 +31,11 @@
       "configure": 0,
       "items": 13,
       "profile": "browser-tabs/profile.json",
-      "sha256": "235e64e8eded7309f48b9af8002e71c63d7338f827c70e2e6399606349e975b7"
+      "sha256": "f102c28885a109d9dfc489e69bee25b6dd20fba901c5743b629e80b2258cf235"
     },
     {
       "id": "discord-voice",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Discord Voice",
       "summary": "Mute, deafen, camera, screen share and your voice channels.",
       "description": "Discord voice controls through Discord's local RPC. The channel and soundboard wheels list your servers once the plugin is signed in.",
@@ -63,11 +63,11 @@
       "configure": 0,
       "items": 8,
       "profile": "discord-voice/profile.json",
-      "sha256": "14b5c650018d2f96fbc0aef85c95c110cdedb92c6ae41f763e4e6a861ef38ac2"
+      "sha256": "96eabf2ef56abda9d03ef02add28f3fb85d98c164a0079e0b1bc9479ebd2ed05"
     },
     {
       "id": "editing-shortcuts",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Editing Shortcuts",
       "summary": "Copy, paste, undo, redo, save and find in any app.",
       "description": "The everyday editing shortcuts with the right keys on each OS (Ctrl on Windows and Linux, ⌘ on macOS).",
@@ -90,11 +90,11 @@
       "configure": 0,
       "items": 8,
       "profile": "editing-shortcuts/profile.json",
-      "sha256": "3d3637a79fd68ed059c34301218d7c9f4a42d65ba6c791966cd08966b3bf6824"
+      "sha256": "4093d9b4192c864d3d84a0d69dcfd012c98f4cc47264f99719f466930550942d"
     },
     {
       "id": "file-tools",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "File Tools",
       "summary": "Convert, resize and zip the files selected in your file manager.",
       "description": "Works on the selection in Explorer, Finder, Dolphin or Files: image conversion and resizing, PDFs from images, zip and unzip, copy path and batch rename.",
@@ -121,11 +121,11 @@
       "configure": 0,
       "items": 12,
       "profile": "file-tools/profile.json",
-      "sha256": "f947511c89c8321a78f46d8771b9ee61fbc519fb954c131a525e8a4645fd09ba"
+      "sha256": "c229658eac2a82151cf5751cb92089565e90e42c1bee08789534723963166159"
     },
     {
       "id": "intellij-debugging",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "IntelliJ Debugging",
       "summary": "Run, debug and step through code in IntelliJ IDEA and other JetBrains IDEs.",
       "description": "Run, debug, step over/into/out, resume and stop, with Search Everywhere and the terminal. Uses the KnobDeck companion plugin for JetBrains IDEs.",
@@ -153,11 +153,11 @@
       "configure": 0,
       "items": 10,
       "profile": "intellij-debugging/profile.json",
-      "sha256": "c116826c5395ef287a5f2623b775b97deb331ed6eaecb0e8db27d5cc893e0258"
+      "sha256": "c49a5c5e2b1efe9a802b0f289a38078cc8de6bf324c6e8f21a1f9e6e49bd8ef8"
     },
     {
       "id": "media-controls",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Media Controls",
       "summary": "Play, skip and set the volume of whatever is playing.",
       "description": "System media keys and the master volume. Works with any player that listens to the OS media controls: browsers, Spotify, VLC, music apps.",
@@ -179,11 +179,11 @@
       "configure": 0,
       "items": 7,
       "profile": "media-controls/profile.json",
-      "sha256": "1676af91e60b1a5fd1bf465ff89ba673db659d647c1437b0f8f55d88875c36d7"
+      "sha256": "3943270e2ab07e0f90c10b1090cfe2ed6cc8854918bf87b2d8b86a7ea81df4ac"
     },
     {
       "id": "philips-hue",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Philips Hue",
       "summary": "Lights on and off, brightness, warmth and scenes.",
       "description": "Controls all Hue lights (group 0) by default; pick a room or light per item after adding. Needs the Hue Bridge pairing in the plugin's setup.",
@@ -211,11 +211,11 @@
       "configure": 0,
       "items": 6,
       "profile": "philips-hue/profile.json",
-      "sha256": "c5a2490ed8d1210b81585a18847e12675aa5ddec60660ffbbbc2b6f4b8dfe0e0"
+      "sha256": "b153614be7c6c6a9b81b52f0967b38e61a95ce460214ac8b41b6fdad80feddf2"
     },
     {
       "id": "power-and-session",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Power & Session",
       "summary": "Lock, sleep, restart and shut down from one ring.",
       "description": "Session and power actions, plus a screenshot and the system settings. Restart and Shut Down run straight away, so place them with care.",
@@ -237,11 +237,11 @@
       "configure": 0,
       "items": 9,
       "profile": "power-and-session/profile.json",
-      "sha256": "6d6ae1f8193b96262699ccb2db6589b3d8e4f4c244d1c50c8169c1fe5415a721"
+      "sha256": "e13cfbb6986752029ad433972e1d9925bed13582d079112c3b390dd94c676b0a"
     },
     {
       "id": "presenter",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Presenter",
       "summary": "Run a slideshow in PowerPoint, Keynote or Impress.",
       "description": "Start and end the show, move between slides, black or white out the screen and see the slide counter.",
@@ -268,11 +268,11 @@
       "configure": 0,
       "items": 8,
       "profile": "presenter/profile.json",
-      "sha256": "8329c958d5192fe7795a62b387fdb538af5d216409277996f3a96a31d4bea17c"
+      "sha256": "8aba9df584b7ea44cd46ac1022700ddf4ecd59d37670fe2b0f881f6819dd1bea"
     },
     {
       "id": "spotify",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Spotify",
       "summary": "Play, skip and see what's playing on Spotify.",
       "description": "Spotify playback with the now-playing title, and the system volume.",
@@ -299,11 +299,11 @@
       "configure": 0,
       "items": 5,
       "profile": "spotify/profile.json",
-      "sha256": "9acb6fce5d025a5416786bdaca56e62d739bd59b26e2acf836cc04050956c8ff"
+      "sha256": "a8952c5d8ad07cce1be1354fb675e22dcaeaa1ec9353c784a4c3a52b6fb59fb2"
     },
     {
       "id": "time-and-weather",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Time & Weather",
       "summary": "Clock, timer, stopwatch, world clock and the forecast.",
       "description": "A local clock, a 5-minute timer, a stopwatch, a world clock wheel, the weather now and the next days and hours. Weather uses your approximate location unless you type one.",
@@ -334,11 +334,11 @@
       "configure": 0,
       "items": 8,
       "profile": "time-and-weather/profile.json",
-      "sha256": "7251209fcecad81f74fab983a10109cfcb678d637a8cc7a537566ad5dc46f882"
+      "sha256": "49ebbf9c2ec4823503ac2cbe5e08205d28cf3e9a77015377286dcb1219b731f9"
     },
     {
       "id": "vs-code",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "VS Code",
       "summary": "Command palette, panels, tasks and debugging for Visual Studio Code.",
       "description": "Drives VS Code through the KnobDeck companion extension (the plugin's setup installs it). Task and debug wheels list what your workspace defines.",
@@ -366,11 +366,11 @@
       "configure": 0,
       "items": 10,
       "profile": "vs-code/profile.json",
-      "sha256": "aa1db3db59716f6e73456a5ae8dfb2bbaf1e54c1739231b1d5658ea227ad7053"
+      "sha256": "fff4c5e134bca9ff4dabf2ddfb895df89a8eeacc4a29b9dab2dd67244ca5e793"
     },
     {
       "id": "window-snapping",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "Window Snapping",
       "summary": "Snap the focused window to halves and corners, or move it to the next screen.",
       "description": "Halves, quarters, maximize, center and next monitor for the window under focus, through the OS window APIs.",
@@ -400,11 +400,11 @@
       "configure": 0,
       "items": 14,
       "profile": "window-snapping/profile.json",
-      "sha256": "6cde37f7c181618d76bc42adb33f1167620d28472057e9641b3aa5e6b1699581"
+      "sha256": "87915c7a24bacfaebe9942db942cbc6e97c17f28b73f2d71eb278586e41caff4"
     },
     {
       "id": "youtube-music",
-      "kind": "dial",
+      "kind": "overlay",
       "name": "YouTube Music",
       "summary": "Playback, likes, shuffle and your playlists in YouTube Music Desktop.",
       "description": "For the YouTube Music Desktop app: play, skip, like or dislike, shuffle and repeat, the player's own volume, and wheels for your playlists and the queue.",
@@ -432,7 +432,7 @@
       "configure": 0,
       "items": 10,
       "profile": "youtube-music/profile.json",
-      "sha256": "31f0fe9759a0386aac1148dd64ea03573c7fdd1d178b9567653b38d22941fefc"
+      "sha256": "717efd2cf225b3a6bfecce933441bd1928e984b95147bb6a0b48134fc5bd44fa"
     },
     {
       "id": "code-studio",

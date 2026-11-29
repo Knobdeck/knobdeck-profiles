@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "file-tools",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "File Tools",
   "summary": "Convert, resize and zip the files selected in your file manager.",
   "description": "Works on the selection in Explorer, Finder, Dolphin or Files: image conversion and resizing, PDFs from images, zip and unzip, copy path and batch rename.",

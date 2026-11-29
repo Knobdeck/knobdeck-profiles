@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "media-controls",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Media Controls",
   "summary": "Play, skip and set the volume of whatever is playing.",
   "description": "System media keys and the master volume. Works with any player that listens to the OS media controls: browsers, Spotify, VLC, music apps.",

@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "window-snapping",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Window Snapping",
   "summary": "Snap the focused window to halves and corners, or move it to the next screen.",
   "description": "Halves, quarters, maximize, center and next monitor for the window under focus, through the OS window APIs.",

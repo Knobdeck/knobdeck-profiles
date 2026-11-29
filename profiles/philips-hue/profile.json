@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "philips-hue",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Philips Hue",
   "summary": "Lights on and off, brightness, warmth and scenes.",
   "description": "Controls all Hue lights (group 0) by default; pick a room or light per item after adding. Needs the Hue Bridge pairing in the plugin's setup.",

@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "spotify",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Spotify",
   "summary": "Play, skip and see what's playing on Spotify.",
   "description": "Spotify playback with the now-playing title, and the system volume.",

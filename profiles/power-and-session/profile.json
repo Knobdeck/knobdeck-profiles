@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "power-and-session",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Power & Session",
   "summary": "Lock, sleep, restart and shut down from one ring.",
   "description": "Session and power actions, plus a screenshot and the system settings. Restart and Shut Down run straight away, so place them with care.",
