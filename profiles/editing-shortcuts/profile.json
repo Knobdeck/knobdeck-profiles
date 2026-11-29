@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "editing-shortcuts",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Editing Shortcuts",
   "summary": "Copy, paste, undo, redo, save and find in any app.",
   "description": "The everyday editing shortcuts with the right keys on each OS (Ctrl on Windows and Linux, ⌘ on macOS).",

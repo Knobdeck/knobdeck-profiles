@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "discord-voice",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Discord Voice",
   "summary": "Mute, deafen, camera, screen share and your voice channels.",
   "description": "Discord voice controls through Discord's local RPC. The channel and soundboard wheels list your servers once the plugin is signed in.",

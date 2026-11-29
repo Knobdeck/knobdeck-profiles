@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "presenter",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Presenter",
   "summary": "Run a slideshow in PowerPoint, Keynote or Impress.",
   "description": "Start and end the show, move between slides, black or white out the screen and see the slide counter.",

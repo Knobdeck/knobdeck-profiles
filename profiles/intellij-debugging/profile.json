@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "intellij-debugging",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "IntelliJ Debugging",
   "summary": "Run, debug and step through code in IntelliJ IDEA and other JetBrains IDEs.",
   "description": "Run, debug, step over/into/out, resume and stop, with Search Everywhere and the terminal. Uses the KnobDeck companion plugin for JetBrains IDEs.",

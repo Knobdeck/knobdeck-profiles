@@ -66,7 +66,7 @@ function missingInputs(def, inputs = {}) {
   }).map((i) => i.key);
 }
 
-/// Exactly two dial toggle states, [On, Off] (items.js onOffStates).
+/// Exactly two overlay toggle states, [On, Off] (items.js onOffStates).
 function onOffStates(states) {
   const list = (states?.length ? states : [{ value: "off", label: "Off", icon: "toggle-left" }, { value: "on", label: "On", icon: "toggle-right" }])
     .map((s) => ({ value: s.value, label: s.label ?? s.value, icon: s.icon ?? null }));
@@ -75,13 +75,13 @@ function onOffStates(states) {
   return [on, off];
 }
 
-const DIAL_TYPE = { button: "button", toggle: "toggle", slider: "slider", wheel: "dynamic" };
+const OVERLAY_TYPE = { button: "button", toggle: "toggle", slider: "slider", wheel: "dynamic" };
 const DECK_TYPE = { button: "button", toggle: "toggle", slider: "slider", wheel: "dynamic_wheel", hold: "hold" };
 
-/// The kind the editor gives an item bound to `ref` (dial items.js / deck model.js newKind).
+/// The kind the editor gives an item bound to `ref` (overlay items.js / deck model.js newKind).
 function kindFor(ref, def, inputs, deck, span) {
-  const type = (deck ? DECK_TYPE : DIAL_TYPE)[def.type];
-  if (!type) throw new Error(`a ${def.type} action can't go on a ${deck ? "deck" : "dial"}`);
+  const type = (deck ? DECK_TYPE : OVERLAY_TYPE)[def.type];
+  if (!type) throw new Error(`a ${def.type} action can't go on a ${deck ? "deck" : "overlay"}`);
   const plugin = def.plugin ? def.plugin : "knobdeck-actions";
   const body = { type, plugin, action_type: ref, inputs: withDefaults(def, inputs) };
   if (type === "toggle") {
@@ -122,7 +122,7 @@ function buildProfile(id) {
   if (file.format !== FORMAT) problems.push(where(`format must be "${FORMAT}"`));
   if (file.version !== 1) problems.push(where("version must be 1"));
   if (file.id !== id) problems.push(where(`id must be the folder name "${id}"`));
-  if (!["dial", "deck"].includes(file.kind)) problems.push(where('kind must be "dial" or "deck"'));
+  if (!["overlay", "deck"].includes(file.kind)) problems.push(where('kind must be "overlay" or "deck"'));
   for (const k of ["name", "summary", "author"]) if (typeof file[k] !== "string" || !file[k].trim()) problems.push(where(`${k} is required`));
   if (!/^\d+\.\d+\.\d+$/.test(file.profileVersion ?? "")) problems.push(where('profileVersion must be semver, e.g. "1.0.0"'));
 
@@ -203,7 +203,7 @@ function buildProfile(id) {
     return platforms;
   }
 
-  /// A dial ring as given; a deck level as a 64-cell grid (Back first in a folder).
+  /// An overlay ring as given; a deck level as a 64-cell grid (Back first in a folder).
   function grid(items, depth) {
     if (!deck) {
       for (const it of items) item(it, depth);
@@ -326,7 +326,7 @@ for (const id of ids) {
     sha256: check ? null : createHash("sha256").update(text).digest("hex"),
   });
 }
-entries.sort((a, b) => (a.kind === b.kind ? 0 : a.kind === "dial" ? -1 : 1) || (b.featured ?? 0) - (a.featured ?? 0) || a.name.localeCompare(b.name));
+entries.sort((a, b) => (a.kind === b.kind ? 0 : a.kind === "overlay" ? -1 : 1) || (b.featured ?? 0) - (a.featured ?? 0) || a.name.localeCompare(b.name));
 
 if (!check) {
   const registry = JSON.stringify({ format: "knobdeck-profile-registry", version: 1, profiles: entries }, null, 2) + "\n";
@@ -343,5 +343,5 @@ if (!check) {
 for (const p of problems) console.error(`error: ${p}`);
 if (check && changed.length) console.error(`out of date (run node scripts/build.mjs and commit): ${changed.join(", ")}`);
 else if (changed.length) console.log(`updated ${changed.join(", ")}`);
-console.log(`${entries.length} profile(s): ${entries.filter((e) => e.kind === "dial").length} dial, ${entries.filter((e) => e.kind === "deck").length} deck`);
+console.log(`${entries.length} profile(s): ${entries.filter((e) => e.kind === "overlay").length} overlay, ${entries.filter((e) => e.kind === "deck").length} deck`);
 if (problems.length || (check && changed.length)) process.exit(1);

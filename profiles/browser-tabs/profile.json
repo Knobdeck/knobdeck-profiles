@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "browser-tabs",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Browser Tabs",
   "summary": "Tabs, history and zoom for Chrome, Edge and Firefox.",
   "description": "Uses the KnobDeck browser companion extension: open, close and reopen tabs, move between them, go back and forward, zoom, and wheels for bookmarks and history.",

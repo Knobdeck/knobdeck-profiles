@@ -1,7 +1,7 @@
 # knobdeck-profiles
 
-Ready-made dial and deck profiles for KnobDeck. The app lists them under **Get Profiles** at the top
-of the dial and deck profile lists, each drawn read-only from its own `profile.json` by the editor's
+Ready-made overlay and deck profiles for KnobDeck. The app lists them under **Get Profiles** at the top
+of the overlay and deck profile lists, each drawn read-only from its own `profile.json` by the editor's
 canvas (no images here); one click adds a profile, after installing (with your OK) the
 plugins it uses and offering their setup.
 
@@ -32,7 +32,7 @@ scripts/                   sync-catalog, build
 {
   "format": "knobdeck-registry-profile", "version": 1,
   "id": "obs-streaming",            // = folder name: lowercase letters, digits, dashes
-  "kind": "deck",                   // "dial" or "deck": which Get Profiles page lists it
+  "kind": "deck",                   // "overlay" or "deck": which Get Profiles page lists it
   "name": "OBS Streaming",
   "summary": "One line for the card.",
   "description": "A paragraph for the details.",
@@ -50,7 +50,7 @@ scripts/                   sync-catalog, build
 }
 ```
 
-`profile` is the same tree the app saves (`items` on a dial, a 64-cell `slices` grid on a deck),
+`profile` is the same tree the app saves (`items` on an overlay, a 64-cell `slices` grid on a deck),
 except that actions are named so they work on every OS:
 
 - **`"action_type": "obs/record"`**: the `record` action of the `obs` plugin. The app turns it into

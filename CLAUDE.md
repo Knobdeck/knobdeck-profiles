@@ -1,6 +1,6 @@
 # KnobDeck profiles — working rules
 
-Ready-made dial and deck profiles, served from `master` by the app site (see README.md). No builds,
+Ready-made overlay and deck profiles, served from `master` by the app site (see README.md). No builds,
 no releases.
 
 ## Rule 1: build after every change, commit what it writes

@@ -2,7 +2,7 @@
   "format": "knobdeck-registry-profile",
   "version": 1,
   "id": "time-and-weather",
-  "kind": "dial",
+  "kind": "overlay",
   "name": "Time & Weather",
   "summary": "Clock, timer, stopwatch, world clock and the forecast.",
   "description": "A local clock, a 5-minute timer, a stopwatch, a world clock wheel, the weather now and the next days and hours. Weather uses your approximate location unless you type one.",
